@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "172737064080",
+    "project_id": "glaadwinai",
+    "storage_bucket": "glaadwinai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:172737064080:android:8fa0ca18f56a30bddabc15",
+        "android_client_info": {
+          "package_name": "com.glaadwin.ai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "172737064080-drhephd4rvd1t60igf36mfirm2i5c7r6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.glaadwin.ai",
+            "certificate_hash": "ad5dcae203f62b4e0f37240645cb7ee62761d1bb"
+          }
+        },
+        {
+          "client_id": "172737064080-2qpiddbfu779vpgik29ls89d93krf1p4.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClYWkBD3dW8BRSA0hqpK9qb8Wq8YEc1U4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "172737064080-2qpiddbfu779vpgik29ls89d93krf1p4.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
